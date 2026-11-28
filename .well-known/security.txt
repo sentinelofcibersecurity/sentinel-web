@@ -1,0 +1,4 @@
+Contact: mailto:sentinelofcibersecurity@gmail.com
+Expires: 2027-11-26T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://sentinelofcybersecurity.cl/.well-known/security.txt
